@@ -1,0 +1,108 @@
+/*
+  index.css
+  ---------
+  Global styles and theme variables for the CRUD app.
+  Primary color: #2563EB (blue)
+  Secondary color: #F8FAFC (light gray/white)
+*/
+
+:root {
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  --color-secondary: #f8fafc;
+  --color-text: #1e293b;
+  --color-border: #e2e8f0;
+  --radius: 12px;
+  --shadow-soft: 0 4px 16px rgba(15, 23, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-secondary);
+  color: var(--color-text);
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* ---- Reusable card style ---- */
+.app-card {
+  background: #ffffff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  border: 1px solid var(--color-border);
+  padding: 1.5rem;
+}
+
+/* ---- Buttons ---- */
+.btn-primary-custom {
+  background-color: var(--color-primary);
+  border: none;
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.5rem 1.25rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+.btn-primary-custom:hover {
+  background-color: var(--color-primary-dark);
+  color: #fff;
+}
+.btn-primary-custom:active {
+  transform: scale(0.98);
+}
+
+/* ---- Navbar ---- */
+.app-navbar {
+  background-color: var(--color-primary);
+  box-shadow: var(--shadow-soft);
+}
+.app-navbar .navbar-brand,
+.app-navbar .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+}
+.app-navbar .nav-link.active {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* ---- Table ---- */
+.crud-table thead {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+.crud-table tbody tr:hover {
+  background-color: #f1f5f9;
+}
+.crud-table {
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* ---- Responsive table wrapper ---- */
+.table-responsive-wrapper {
+  overflow-x: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+}
+
+/* ---- Loading spinner container ---- */
+.spinner-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 0;
+}
+
+/* ---- Hero section on Home page ---- */
+.hero-section {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #1e40af 100%);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 4rem 2rem;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+}
